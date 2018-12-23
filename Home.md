@@ -5,8 +5,3 @@
 Hi, and welcome to Team 1816's 2019 robot wiki. 
 
 The wiki is divided into 3 sections, each with their own sub-sections. Each class has its own wiki entry that will offer an overview of that file. You can use the table of contents below to navigate.
-
-## Table of Contents
-* Subsystems
-* Commands
-* Robot & Utils
