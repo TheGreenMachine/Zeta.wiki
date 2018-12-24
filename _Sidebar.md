@@ -1,4 +1,5 @@
-# Table of Contents
+### Table of Contents
 * Commands
 * Subsystems
 * Utilities
+* [Code Style](/Style)
