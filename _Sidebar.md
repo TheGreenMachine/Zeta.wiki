@@ -2,4 +2,4 @@
 * Commands
 * Subsystems
 * Utilities
-* [Code Style](/Style)
+* [[Code Style|Style]]
