@@ -20,3 +20,6 @@ $ git tag -a nsr-day1 -m "Stable code for day 1 of North Star Regional"
 ```
 
 This allows us to easily revert or check out previous stable code without having to remember commit IDs or search the commit history. 
+
+### Pull Requests
+Pull requests should be grouped into smaller sets of logically related changes. Try to avoid 'monolith' pull requests, as these are difficult to review. Having several smaller pull requests allows for freedom and choice in which changes to implement. Pull request messages should be descriptive and describe exactly what the changes would do if merged.
