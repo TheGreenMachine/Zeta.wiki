@@ -7,7 +7,7 @@ Team 1816 The Green Machine uses Git for its version control system. This year, 
 This branch is the holy grail. You never push to master directly. You never force push to master. All code must be tested before merging to master. We should be able to deploy master to our robot at any time and be competition ready. All merges to master will come from the `develop` branch, and a pull request will be opened that is reviewed by at least one veteran member or mentor.
 
 ### **The `develop` branch**
-This is the branch where most active development takes place. It does not neccessarily have to be stable. All members can push to this branch. However, for larger features, it is recommended to create a feature branch.
+This is the branch where most active development takes place. It does not neccessarily have to be stable. All members can push to this branch. However, you never force push to `develop`. However, for larger features, it is recommended to create a feature branch.
 
 ### Feature branches
 This is a branch that has been branched from `develop` to contain changes that can be logically grouped as one feature or set of features. All feature branches should start with the prefix `feature/`.
