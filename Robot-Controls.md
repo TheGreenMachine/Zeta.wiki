@@ -20,8 +20,8 @@
 
 # Gamepad Mappings
 ## Driver Gamepad
-* L Joystick - Throttle
-* R Joystick - Rotation
+* L Joystick Y - Throttle
+* R Joystick X - Rotation
 * L Bumper - Release beak (held)
 * L Trigger - Eject hatch
 * R Bumper - Camera Toggle
@@ -36,6 +36,7 @@
 * Button ? - Intake cargo (held, arm and intake up when released)
 * Button ? - Toggle shooter position (cargo ship <-> rocket)
 * Button ? - Eject cargo
+* ? Joystick Y - Manually control shooter position
 
 * D Pad up/down - Climber arm up/down
 * Button ? - Toggle climber piston
