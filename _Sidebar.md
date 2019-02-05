@@ -1,4 +1,5 @@
 ### Table of Contents
+* Robot Controls
 * Commands
 * Subsystems
 * Utilities
