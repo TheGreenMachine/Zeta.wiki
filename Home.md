@@ -9,6 +9,8 @@ This wiki is divided into 3 sections, each with their own sub-sections: Commands
 ## Zeta
 [general robot overview]
 
+### [Robot Controls](some_other_url_here)
+
 ### [Commands](some_url_here)
 ### [Subsystems](some_url_here)
 ### [Utilities](some_url_here)
