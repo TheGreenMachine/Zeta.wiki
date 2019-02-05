@@ -22,4 +22,22 @@
 ## Driver Gamepad
 * L Joystick - Throttle
 * R Joystick - Rotation
+* L Bumper - Release beak (held)
+* L Trigger - Eject hatch
+* R Bumper - Camera Toggle
+* R Trigger - Eject cargo
+* D Pad up/down - Climber arm up/down
+* Button A - Toggle climber piston
 ## Operator Gamepad
+* Button ? - Release beak (held, grip when released)
+* Button ? - Eject hatch (held, withdraw pistons when released)
+* Button ? - Intake hatch (held, arm up and grip when released)
+
+* Button ? - Intake cargo (held, arm and intake up when released)
+* Button ? - Toggle shooter position (cargo ship <-> rocket)
+* Button ? - Eject cargo
+
+* D Pad up/down - Climber arm up/down
+* Button ? - Toggle climber piston
+## Button Board
+* Button 1 - On command, when in range, drive to hatch (and optionally place)
