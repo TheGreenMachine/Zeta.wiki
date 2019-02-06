@@ -22,8 +22,8 @@
 ## Driver Gamepad
 * L Joystick Y - Throttle
 * R Joystick X - Rotation
-* L Bumper - Release beak (held)
-* L Trigger - Eject hatch
+* L Bumper - Eject Beak
+* L Trigger - Release beak (held)
 * R Bumper - Camera Toggle
 * R Trigger - Eject cargo
 * D Pad up/down - Climber arm up/down
