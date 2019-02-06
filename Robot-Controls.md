@@ -15,7 +15,7 @@
 
 ## Climber:
 ### Static state (Gripper closed)
-* Button G (while held): Gripper open
+* Button G (toggle): Gripper toggle
 * Direction pad: Climber out / in at constant power
 
 # Gamepad Mappings
