@@ -30,17 +30,16 @@
 * Button A - Toggle climber piston
 ## Operator Gamepad
 * Button A - Release beak (held, grip when released)
-* D Pad left/right - Hatch intake up/down
-* D Pad up/down - Hatch intake in/out
-
-* Button X - Cargo intake down - intaking
-* Button B - Cargo intake up - Shooter to Bay position
+* D Pad Left - Hatch intake down (held, up on release)
+* D Pad Down - Hatch intake in
+* Button B - Cargo intake down - intake powered - while held
+* Button B - Cargo intake up - Shooter to Bay position - when released
+* Button X - Cargo intake down - Shooter to Rocket position
 * L Trigger - Bring intake in, stop wheels
-* L Bumper - Cargo intake down - Shooter to Rocket position
-* R Trigger - Eject cargo
-
-* L Joystick Y -Manually control climber position
+* R Trigger - Spin shooter wheels out
+* R Bumper - Spin shooter wheels in
+* L Joystick Y - Climber up/down
 * Button ? - Toggle climber piston
 
 ## Button Board
-* Button 1 - On command, when in range, drive to hatch (and optionally place)
+* Button ? - On command, when in range, drive to hatch (and optionally place)
