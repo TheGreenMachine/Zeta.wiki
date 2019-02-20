@@ -1,46 +1,30 @@
-# Subsystem Command Functions
-## Hatch:
-### Static State (Collector in, beak gripped, shooter pistons retracted)
-* Button A (While held): Beak release (for human feeder station)
-* Button B (While held): Fire shooter --> time delay for XXms --> Beak Release
-* Button C (While held): Collector out, intake wheels running, beak released
-* Button C (When released): Intake wheels stop, collector up --> time delay from piston sensor in XXms --> Beak grip
-
-## Cargo:
-### Static State (Collector in, Shooter in upper position
-* Button D (While held): Collector out, intake running --> time delay --> shooter to lower position, shooter wheels intake
-* Button D (When released): Shooter wheels stop, intake wheels stop, shooter to upper position --> Look for encoder position of shooter --> intake up
-* Button E: Toggle shooter position from upper (cargo ship) to middle (rocket)
-* Button F (while held): Run shooter wheels out
-
-## Climber:
-### Static state (Gripper closed)
-* Button G (toggle): Gripper toggle
-* Direction pad: Climber out / in at constant power
+# Subsystem Default States
+* Hatch Mechanisms: Intake up, beak gripped, puncher retracted
+* Cargo Mechanisms: Intake up, shooter at cargo bay height
+* Climber Mechanisms: Fully retracted, gripper closed
 
 # Gamepad Mappings
 ## Driver Gamepad
 * L Joystick Y - Throttle
 * R Joystick X - Rotation
-* L Bumper - Eject Beak
+* L Bumper - Eject Beak (held)
 * L Trigger - Release beak (held)
-* R Bumper - Camera Toggle
+* R Bumper - Slow mode drivetrain (held)
 * R Trigger - Eject cargo
 * D Pad up/down - Climber arm up/down
-* Button A - Toggle climber piston
+* Button Y - Flip drivetrain (toggle)
+* Button X - Climber solenoid forward (grip)
+* Button B - Climber solenoid reverse (ungrip)
+* Button A - Climber solenoid neutral
 ## Operator Gamepad
 * Button A - Set Beak not gripped
 * Button Y - Set Beak gripped
-* D Pad Left - Hatch intake down (held, up on release)
-* D Pad Down - Hatch intake in
-* Button B - Cargo intake down - intake powered
-* Button X - Cargo intake up - Shooter to Bay position - when released
-* D Pad Up - Cargo intake down - Shooter to Rocket position
-* L Trigger - Bring intake in, stop wheels
+* D Pad Left/Right - Hatch intake down/up
+* D Pad Down - Hatch intake in (manual)
+* L Bumper - Cargo intake down, shooter down, intaking
+* Button B - Cargo intake up, shooter up, cargo bay position
+* Button X - Cargo intake up, shooter up, rocket position
+* L Trigger - Cargo intake up, stop wheels
 * R Trigger - Spin shooter wheels out
 * R Bumper - Spin shooter wheels in
 * L Joystick Y - Climber up/down
-* Button ? - Toggle climber piston
-
-## Button Board
-* Button ? - On command, when in range, drive to hatch (and optionally place)
