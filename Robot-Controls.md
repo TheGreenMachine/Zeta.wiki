@@ -13,9 +13,9 @@
 * R Trigger - Eject cargo
 * D Pad up/down - Climber arm up/down
 * Button Y - Flip drivetrain (toggle)
-* Button X - Climber solenoid forward (grip)
-* Button B - Climber solenoid reverse (ungrip)
-* Button A - Climber solenoid neutral
+* Button X - Auto Loading (while held)
+* Button B - Climber solenoid (toggle)
+* Button A - Auto Score (while held)
 ## Operator Gamepad
 * Button A - Set Beak not gripped
 * Button Y - Set Beak gripped
