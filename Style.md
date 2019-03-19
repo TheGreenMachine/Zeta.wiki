@@ -13,4 +13,4 @@ The Google Java Style Guide also requires writing Javadoc for every `public` cla
 > ## 5.1 Rules common to all identifiers
 > Identifiers use only ASCII letters and digits, and, in a small number of cases noted below, underscores. Thus each valid identifier name is matched by the regular expression `\w+`.
 >
-> In Google Style, special prefixes or suffixes are **not** used<ins>, unless those prefixes are essential to the variable name and do not simply denote type, such as x and y prefixes</ins>. For example, these names are not Google Style: `name_`, `mName`, `s_name` and `kName`<ins>, however these names are allowed: `xCoord`, `yPos`</ins>.
+> In Google Style, special prefixes or suffixes are **not** used<ins>, unless those prefixes are essential to the variable name and do not simply denote type, such as x and y prefixes</ins>. For example, these names are not Google Style: `name_`, `mName`, `s_name` and `kName`<ins>, however, these names are allowed: `xCoord`, `yPos`</ins>.
