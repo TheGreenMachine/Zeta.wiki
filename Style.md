@@ -9,7 +9,7 @@ The Google Java Style Guide also requires writing Javadoc for every `public` cla
 > ## 4.2 Block indentation: ~~+2~~ <u>+4</u> spaces
 > Each time a new block or block-like construct is opened, the indent increases by ~~two~~ <u>four</u> spaces. When the block ends, the indent returns to the previous indent level. The indent level applies to both code and comments throughout the block. (See the example in Section 4.1.2, Nonempty blocks: K & R Style.)
 
-*From [Google Java Style Guide &sect; 5.2](https://google.github.io/styleguide/javaguide.html#s5.2-specific-identifier-names)*:
+*From [Google Java Style Guide &sect; 5.1](https://google.github.io/styleguide/javaguide.html#s5.1-identifier-names)*:
 > ## 5.1 Rules common to all identifiers
 > Identifiers use only ASCII letters and digits, and, in a small number of cases noted below, underscores. Thus each valid identifier name is matched by the regular expression `\w+`.
 >
