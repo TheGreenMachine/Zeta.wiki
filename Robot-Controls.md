@@ -1,30 +1,28 @@
-# Subsystem Default States
-* Hatch Mechanisms: Intake up, beak gripped, puncher retracted
-* Cargo Mechanisms: Intake up, shooter at cargo bay height
-* Climber Mechanisms: Fully retracted, gripper closed
-
 # Gamepad Mappings
 ## Driver Gamepad
+### Drivetrain
 * L Joystick Y - Throttle
 * R Joystick X - Rotation
+* R Bumper - Slow mode drivetrain (held)
+* Button Y - Flip drivetrain (toggle)
+* Button X - Drive to Target + Auto-Beak (while held)
+* Button A - Drive to Target (while held)
+### Birdbeak
 * L Bumper - Eject Beak (held)
 * L Trigger - Release beak (held)
-* R Bumper - Slow mode drivetrain (held)
+### Cargo
 * R Trigger - Eject cargo
-* D Pad up/down - Climber arm up/down
-* Button Y - Flip drivetrain (toggle)
-* Button X - Auto Loading (while held)
-* Button B - Climber solenoid (toggle)
-* Button A - Auto Score (while held)
+### Climber
+* Button B - Climber + Camera Piston (toggle)
 ## Operator Gamepad
+### Birdbeak
 * Button A - Set Beak not gripped
 * Button Y - Set Beak gripped
-* D Pad Left/Right - Hatch intake down/up
-* D Pad Down - Hatch intake in (manual)
-* L Bumper - Cargo intake down, shooter down, intaking
+### Cargo
+* L Bumper - Cargo intake down, shooter down, intake on
 * Button B - Cargo intake up, shooter up, cargo bay position
 * Button X - Cargo intake up, shooter up, rocket position
-* L Trigger - Cargo intake up, stop wheels
 * R Trigger - Spin shooter wheels out
 * R Bumper - Spin shooter wheels in
-* L Joystick Y - Climber up/down
+### Climber
+* L Joystick Y - Climber Arm Control
